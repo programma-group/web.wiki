@@ -21,4 +21,4 @@ Trabajaremos con dos branches `master` y `develop`. `master` se utilizará para 
 
 #### Recursos adicionales sobre git flow
 
-* Introducción a git flow
+* Introducción a git flow https://www.youtube.com/watch?v=xgo60yhetZk
